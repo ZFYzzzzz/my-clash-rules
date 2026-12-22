@@ -1,0 +1,8 @@
+# 私人强制直连规则（最高优先级，零敏感信息；请勿填入内网私有域名或密码）
+# 格式示例：
+#   - DOMAIN-SUFFIX,example-cn.com
+#   - DOMAIN,exact.example.com
+#   - PROCESS-NAME,SomeApp.exe
+#   - IP-CIDR,1.2.3.4/32,no-resolve
+payload:
+  - DOMAIN-SUFFIX,direct.local.invalid

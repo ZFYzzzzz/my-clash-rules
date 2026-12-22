@@ -1,0 +1,5 @@
+# 私人屏蔽/广告拦截规则（REJECT，零敏感信息）
+# 格式示例：
+#   - DOMAIN-SUFFIX,ad.example.com
+payload:
+  - DOMAIN-SUFFIX,reject.local.invalid

@@ -1,0 +1,6 @@
+# Steam 核心直连根域（结账防跨区风控 / 下载主备管道 / SDR 联机中继）
+payload:
+  - DOMAIN,checkout.steampowered.com
+  - DOMAIN-SUFFIX,steamcontent.com
+  - DOMAIN,steampipe.akamaized.net
+  - DOMAIN-SUFFIX,steamserver.net

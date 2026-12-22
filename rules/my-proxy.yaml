@@ -1,0 +1,6 @@
+# 私人强制代理规则（走 🚀 日常代理，零敏感信息；请勿填入内网私有域名或密码）
+# 格式示例：
+#   - DOMAIN-SUFFIX,example.com
+#   - DOMAIN,exact.example.com
+payload:
+  - DOMAIN-SUFFIX,proxy.local.invalid

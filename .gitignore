@@ -1,0 +1,12 @@
+# Defensive ignore: never commit secrets, subscriptions, nodes, or local backups
+*secret*
+*token*
+*password*
+*sub*
+*node*
+*android-export*
+*MyRules-Android*
+*MyRules-Mihomo*
+*R0kyYUhbujON*
+*.bak
+*.log
