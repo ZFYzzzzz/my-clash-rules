@@ -7,3 +7,4 @@
 payload:
   - DOMAIN-SUFFIX,direct.local.invalid
   - DOMAIN-SUFFIX,metaauth.com
+  - DOMAIN-SUFFIX,sdgun.net
